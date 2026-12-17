@@ -205,8 +205,11 @@ export function Footer({ contact }: { contact: ContactInfo }) {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-8 text-xs text-slatecopy sm:flex-row">
-          <p>&copy; {year} GOJO CINEMA. All rights reserved.</p>
-          <div className="flex items-center gap-6 font-medium">
+          <p>
+            &copy; {year} BALAJI INFOTECH SOLUTIONS. GOJO CINEMA is a unit of
+            BALAJI INFOTECH SOLUTIONS. All Rights Reserved.
+          </p>
+          <div className="flex shrink-0 items-center gap-6 font-medium">
             <Link
               href="/privacy-policy"
               className="transition-colors hover:text-crimson"
